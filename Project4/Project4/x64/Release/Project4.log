@@ -1,0 +1,23 @@
+﻿  main.cpp
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(261,24): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(744,39): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(782,34): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(1047,31): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(1068,31): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(1256,23): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(1288,22): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(2010,9): warning C4551: function call missing argument list
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(2081,13): warning C4551: function call missing argument list
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(2191,13): warning C4551: function call missing argument list
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(2423,13): warning C4551: function call missing argument list
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(2535,17): warning C4551: function call missing argument list
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(2948,13): warning C4551: function call missing argument list
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(3056,13): warning C4551: function call missing argument list
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(4021,13): warning C4551: function call missing argument list
+C:\Users\Abdullah\source\repos\Project4\Project4\main.cpp(4123,13): warning C4551: function call missing argument list
+  Generating code
+  0 of 601 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  Project4.vcxproj -> C:\Users\Abdullah\source\repos\Project4\x64\Release\Project4.exe
